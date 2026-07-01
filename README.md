@@ -1,20 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# IHS Healthcare AI Platform
 
-# Run and deploy your AI Studio app
+An AI-powered healthcare platform designed to enhance patient experience through intelligent customer service, appointment management, and digital healthcare support.
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/6453667c-c7a9-4e34-8d96-d891ecfc0c8b
+IHS Healthcare AI Platform is a prototype that demonstrates how Artificial Intelligence can improve patient engagement and healthcare accessibility by combining a modern healthcare website with an AI-powered customer service assistant.
 
-## Run Locally
+The project was created using Google AI Studio based on my concept, workflow, and functional requirements. AI was used as a development assistant to accelerate the implementation of the prototype.
 
-**Prerequisites:**  Node.js
+## Key Features
 
+- AI Customer Service Assistant
+- Appointment Booking
+- Medical Specialties Directory
+- Interactive Patient Support
+- Frequently Asked Questions (FAQ)
+- Contact & Messaging System
+- Administrative Revenue Cycle Dashboard
+- Modern Responsive User Interface
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Technologies
+
+- Google AI Studio
+- HTML5
+- CSS3
+- TypeScript
+- Vite
+- Gemini API
+
+## Purpose
+
+This project demonstrates how AI can support healthcare organizations by improving patient communication, reducing administrative workload, and enhancing the overall patient experience.
+
+## Disclaimer
+
+This is a prototype created for educational, innovation, and demonstration purposes. It does not represent a production healthcare system and does not process real patient data.
+
+## Author
+
+**Ahmed Abdelkafy**
+
+Healthcare Professional Administrator| AI Healthcare Innovation | Digital Health | Patient Experience
