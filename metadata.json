@@ -1,0 +1,6 @@
+{
+  "name": "IHS Healthcare",
+  "description": "A modern, professional hospital website featuring advanced medical services, online appointment booking, and the IHS AI Assistant widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
